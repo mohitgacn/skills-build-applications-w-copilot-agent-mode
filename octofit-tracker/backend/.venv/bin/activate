@@ -1,0 +1,3 @@
+#!/bin/bash
+# This is a simple example; real activation scripts will have more logic
+echo "Activating Python virtual environment..."
